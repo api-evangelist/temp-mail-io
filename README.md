@@ -64,16 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Temp Mail provides a disposable, anonymous email service that lets users receive temporary emails without registration. It offers free and premium plans, browser extensions, mobile apps, custom domains, and an API for developers. The service emphasizes privacy, no logging of IP addresses, and quick message delivery, making it useful for sign‑ups, testing, and protecting personal inboxes from spam and tracking.
+Temp Mail provides disposable temporary email addresses that protect user privacy and prevent spam. Users can instantly generate anonymous inboxes without registration, use them for sign‑ups, testing, or automation, and optionally extend or customize domains. The service offers a free tier, premium features, browser extensions, mobile apps, and an API for developers to integrate temporary email functionality into their applications.
 
-**Areas:** Company · Email · Disposable · Privacy · API
+**Areas:** Email · Privacy · Disposable · API · Service
 
 ## Temp Mail on APIs.io
 
 Everything profiled for Temp Mail is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/temp-mail-io/](https://apis.io/providers/temp-mail-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
+- [Temp Mail API](https://apis.io/apis/temp-mail-io/temp-mail-api/) — Temporary email API
 - [Temp Mail API](https://apis.io/apis/temp-mail-io/temp-mail-io-api/) — Temp Mail API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
 
 ### Published properties
@@ -88,8 +89,8 @@ The data models the API reads and writes.
 - [GetV1DomainsResponse](https://apis.io/schemas/temp-mail-io/temp-mail-io-get-v1-domains-response/)
 - [GetV1MessagesA48B927E3A2442FfA748D516E5474F85AttachmentsB59C](https://apis.io/schemas/temp-mail-io/temp-mail-io-get-v1-messages-a48-b927-e3-a2442-ff-a748-d516-e5474-f85-attachments-b59-c/)
 - [GetV1MessagesA48B927E3A2442FfA748D516E5474F85SourceResponse](https://apis.io/schemas/temp-mail-io/temp-mail-io-get-v1-messages-a48-b927-e3-a2442-ff-a748-d516-e5474-f85-source-response/)
-- [GetV1MessagesIdResponse](https://apis.io/schemas/temp-mail-io/temp-mail-io-get-v1-messages-id-response/)
 - [GetV1RateLimitResponse](https://apis.io/schemas/temp-mail-io/temp-mail-io-get-v1-rate-limit-response/)
+- [PostV1EmailsResponse](https://apis.io/schemas/temp-mail-io/temp-mail-io-post-v1-emails-response/)
 
 #### JSON-LD (1)
 
@@ -115,8 +116,9 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://temp-mail.io/)
-- [Documentation](https://dev.temp-mail.io/)
-- [Getting started](https://docs.temp-mail.io/docs/getting-started)
+- [Documentation](https://docs.temp-mail.io/)
+- [Getting started](https://temp-mail.io/en)
+- [API reference](https://temp-mail.io/api)
 - [Support](https://temp-mail.io/help)
 - [Blog](https://temp-mail.io/blog)
 - [Terms of service](https://temp-mail.io/terms-of-service)
@@ -125,18 +127,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.2** — developing · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 49.2** — developing · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 59.9 |
+| Contract quality | 54.2 |
 | Contract governance | 79.1 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 57.1 |
+| Developer ergonomics | 64.3 |
 | Access clarity | 27.7 |
 
-**Agent readiness 35.4** — agent-ready
+**Agent readiness 38.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -147,7 +149,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -162,9 +164,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
